@@ -30,4 +30,4 @@ ht-degree: 0%
 
 将两张很棒的Adobe[!DNL Stock]照片组合在一起，将人吸引到您的社交帖子中。
 
->[!VIDEO](https://video.tv.adobe.com/v/331836?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509465?captions=chi_hans&hidetitle=true)

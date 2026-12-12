@@ -30,4 +30,4 @@ ht-degree: 0%
 
 使用Adobe[!DNL Stock]中的交互性、动画和可编辑图稿的强大功能，以视觉方式展示财务信息。
 
->[!VIDEO](https://video.tv.adobe.com/v/331832?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509520?captions=chi_hans&hidetitle=true)

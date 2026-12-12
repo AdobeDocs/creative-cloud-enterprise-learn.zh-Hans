@@ -35,4 +35,4 @@ ht-degree: 0%
 
 使用Adobe[!DNL Stock]和Photoshop为您的电子邮件添加停止操作动画。
 
->[!VIDEO](https://video.tv.adobe.com/v/331838?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509483?captions=chi_hans&hidetitle=true)
