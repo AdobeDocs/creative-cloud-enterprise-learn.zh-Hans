@@ -35,4 +35,4 @@ ht-degree: 0%
 
 使用Adobe[!DNL Stock]中逼真的打包模板设计和可视化您的自定义设计。
 
->[!VIDEO](https://video.tv.adobe.com/v/331823?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509348?captions=chi_hans&hidetitle=true)

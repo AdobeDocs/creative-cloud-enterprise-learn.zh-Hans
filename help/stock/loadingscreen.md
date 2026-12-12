@@ -32,4 +32,4 @@ ht-degree: 0%
 
 自定义Adobe[!DNL Stock]中的矢量图稿，以便为移动应用程序创建令人不寒而栗的加载屏幕动画。
 
->[!VIDEO](https://video.tv.adobe.com/v/331814?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509438?captions=chi_hans&hidetitle=true)

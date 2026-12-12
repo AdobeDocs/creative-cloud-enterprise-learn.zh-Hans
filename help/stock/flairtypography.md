@@ -30,4 +30,4 @@ ht-degree: 0%
 
 利用Adobe[!DNL Stock]中的元素和After Effects中的动画样式，让您的文本栩栩如生。
 
->[!VIDEO](https://video.tv.adobe.com/v/331807?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509303?captions=chi_hans&hidetitle=true)

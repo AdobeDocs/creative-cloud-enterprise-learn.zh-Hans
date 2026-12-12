@@ -30,4 +30,4 @@ ht-degree: 0%
 
 合并Adobe[!DNL Stock]中的各种资源，以具有视觉吸引力的信息图表的形式传达准则。
 
->[!VIDEO](https://video.tv.adobe.com/v/331811?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509510?captions=chi_hans&hidetitle=true)

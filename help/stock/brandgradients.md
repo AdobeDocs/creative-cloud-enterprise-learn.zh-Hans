@@ -30,4 +30,4 @@ ht-degree: 0%
 
 使用可编辑的矢量将动画导入新闻稿图形中，以用于Adobe[!DNL Stock]。
 
->[!VIDEO](https://video.tv.adobe.com/v/331809?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509411?captions=chi_hans&hidetitle=true)

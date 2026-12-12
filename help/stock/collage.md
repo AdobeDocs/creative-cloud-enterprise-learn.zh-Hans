@@ -32,4 +32,4 @@ ht-degree: 0%
 
 制作吸引眼球的海报。 在Adobe[!DNL Stock]中查找相关图像，并在Adobe Illustrator中设计具有醒目3D效果的拼贴。
 
->[!VIDEO](https://video.tv.adobe.com/v/331805?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509294?captions=chi_hans&hidetitle=true)
